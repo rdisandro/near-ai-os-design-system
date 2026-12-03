@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact|fork",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Near AI OS Design System: before any UI or token work, read design/CONVENTIONS.md (the file map, taste rules and rejected list), design/tokens.json, design/DECISIONS.md and design/refs/. Never invent a value: ask, then add it to tokens/near-ai.tokens.json.'"
+          }
+        ]
+      }
+    ]
+  }
+}
